@@ -5,6 +5,7 @@ This repository documents a hands-on machine-learning learning sprint. Each day 
 ## Current progress
 
 - [Day 01](day-01/README.md): linear regression, logistic regression, regularization, cross-validation, and hyperparameter tuning
+- [Day 02](day-02/README.md): k-nearest neighbors, Gaussian naive Bayes, and support vector machines
 
 ## Setup
 
